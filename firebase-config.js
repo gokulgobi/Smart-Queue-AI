@@ -3,7 +3,7 @@
  * Project: logic-legends-pro1
  */
 const FIREBASE_CONFIG = {
-  apiKey:            "AIzaSyDNyS-xwDhNzVSAN2kx-RuAwEZNao7mDtw",
+ 
   authDomain:        "logic-legends-pro1.firebaseapp.com",
   projectId:         "logic-legends-pro1",
   storageBucket:     "logic-legends-pro1.firebasestorage.app",
